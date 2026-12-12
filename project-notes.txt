@@ -1,0 +1,8 @@
+Git and GitHub Project
+
+1. Created a GitHub repository.
+2. Practised Git commands.
+3. Created feature branches.
+4. Updated README documentation.
+5. Practised Pull Requests and merging.
+6. Learned remote repository synchronization.
